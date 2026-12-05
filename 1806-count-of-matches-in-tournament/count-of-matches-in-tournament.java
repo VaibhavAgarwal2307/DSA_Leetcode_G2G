@@ -1,8 +1,7 @@
 class Solution {
     public int numberOfMatches(int n) {
         
-      int c= countOfMatches(n);
-      return c;
+      return countOfMatches(n);  
     }
 
     int countOfMatches(int n)
