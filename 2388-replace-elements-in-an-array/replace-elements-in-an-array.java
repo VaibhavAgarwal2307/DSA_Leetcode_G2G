@@ -12,7 +12,7 @@ class Solution {
         {
             int idx=map.get(operations[i][0]);
             nums[idx]=operations[i][1];
-            map.remove(operations[i][0]);
+           
             map.put(operations[i][1], idx);
         }
 
