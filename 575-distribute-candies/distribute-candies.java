@@ -1,12 +1,19 @@
 class Solution {
     public int distributeCandies(int[] candyType) {
 
-        Set<Integer> set=new HashSet<>();
+        Arrays.sort(candyType);
 
-        for(int candy: candyType)
-        set.add(candy);
+        int count=1;
 
-        return Math.min(set.size(), candyType.length/2);
+        for(int i=1; i<candyType.length; i++)
+        {
+            if(candyType[i]!=candyType[i-1])
+            count++;
+
+            if(count==candyType.length/2)
+            break;
+        }
+        return Math.min(count, candyType.length/2);
         
     }
 }
