@@ -6,7 +6,7 @@ class Solution {
         {
            if((n & 1)==1)
            c++;
-           n= n>>>1;
+           n= n>>1;
         }
 
         return c;
