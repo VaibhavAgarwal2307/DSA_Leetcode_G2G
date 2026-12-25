@@ -13,7 +13,7 @@ class Solution {
                 if((k&1)==1)
                 c++;
 
-                k=k>>>1;      
+                k=k>>1;      
             } 
             ans[i]=c;    
         }
