@@ -11,15 +11,16 @@
 class Solution {
     public int getDecimalValue(ListNode head) {
 
-        int res=0;
         
-        ListNode curr= head;
-        while(curr!=null)
-        {
-         res= res*2 +curr.val;
-         curr=curr.next;
-        }
+     ListNode current=head;
+     int ans=0;
 
-        return res;
+     while(current!=null)
+     {
+        ans=ans*2 + current.val;
+        current=current.next;
+     }
+   
+        return ans;   
     }
 }
