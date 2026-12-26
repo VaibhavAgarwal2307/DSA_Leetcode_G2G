@@ -11,23 +11,20 @@
 class Solution {
     public ListNode middleNode(ListNode head) {
         
-        ListNode current=head;
+        ListNode slow=head;
+        ListNode fast=head;
 
-        int c=0, k=0;
+        if(slow==null)
+        return null;
 
-        while(current!=null)
+        
+        while(fast!=null && fast.next!=null)
         {
-            current=current.next;
-            c++;
+            fast=fast.next.next;
+            slow=slow.next;
         }
 
-        current=head;
-
-        while(k!=c/2)
-        {
-            current=current.next;
-            k++;
-        }
-        return current;
+        
+        return slow;
     }
 }
