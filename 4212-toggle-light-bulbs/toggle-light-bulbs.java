@@ -3,15 +3,20 @@ class Solution {
         
         List<Integer> blb=new ArrayList<>();
 
-        for(int i: bulbs)
-        {
-            if(blb.contains(i))
-            blb.remove(Integer.valueOf(i));
-            else
-            blb.add(i);
-        }
+        boolean[] isOn=new boolean[101];
 
-        Collections.sort(blb);
-        return blb;
+for(int b: bulbs)
+{
+    isOn[b]=!isOn[b];
+}
+
+
+for(int i=1; i<=100; i++)
+{
+    if(isOn[i])
+    blb.add(i);
+}
+return blb;
+
     }
 }
